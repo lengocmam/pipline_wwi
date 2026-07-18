@@ -12,7 +12,7 @@ Project này giải quyết bằng cách dựng một pipeline dữ liệu chu�
 
 ## 2. Kiến trúc
 
-![alt text](image-3.png)
+![alt text](picture/image-3.png)
 
 ```
 Nguồn dữ liệu (OLTP WWI: customers, products, invoices, orders, transactions)
@@ -51,7 +51,7 @@ Mở **n8n**: `http://localhost:5678` → Import `n8n/workflow_extract_load.json
 
 ### Dashboard 1 — "WWI - Business Overview" (cho Ban Giám Đốc)
 
-![alt text](image.png)
+![alt text](picture/image.png)
 
 | Biểu đồ | Trả lời câu hỏi gì |
 |---|---|
@@ -64,7 +64,7 @@ Mở **n8n**: `http://localhost:5678` → Import `n8n/workflow_extract_load.json
 
 ### Dashboard 2 — "WWI - Công nợ & Thu hồi vốn" (cho Tài chính)
 
-![alt text](image-1.png)
+![alt text](picture/image-1.png)
 
 | Biểu đồ | Trả lời câu hỏi gì |
 |---|---|
@@ -77,7 +77,7 @@ Mở **n8n**: `http://localhost:5678` → Import `n8n/workflow_extract_load.json
 
 ### Dashboard 3 — "WWI - Vận hành kho & Fulfillment" (cho Operations)
 
-![alt text](image-2.png)
+![alt text](picture/image-2.png)
 
 | Biểu đồ | Trả lời câu hỏi gì |
 |---|---|
@@ -125,7 +125,7 @@ Ghi lại để dùng khi phỏng vấn — đây là kinh nghiệm vận hành 
 ## 7. Chi tiết Star Schema (Dim/Fact) và Data Mart
 
 ### 7.1 Sơ đồ quan hệ (ERD)
-![alt text](image-4.png)
+![alt text](picture/image-4.png)
 ### 7.2 Dimension (4 bảng, schema `dwh_dwh`)
 
 | Bảng | Grain | Cột chính |
