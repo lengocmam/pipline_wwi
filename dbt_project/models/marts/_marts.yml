@@ -1,0 +1,56 @@
+version: 2
+
+models:
+  - name: dim_customer
+    columns:
+      - name: customer_key
+        tests: [unique, not_null]
+      - name: source_customer_id
+        tests: [unique, not_null]
+
+  - name: dim_product
+    columns:
+      - name: product_key
+        tests: [unique, not_null]
+
+  - name: dim_salesperson
+    columns:
+      - name: salesperson_key
+        tests: [unique, not_null]
+
+  - name: dim_date
+    columns:
+      - name: date_key
+        tests: [unique, not_null]
+
+  - name: fact_sales_invoice_line
+    description: "Grain: 1 dòng hóa đơn (Sales Analysis)."
+    columns:
+      - name: source_invoice_line_id
+        tests: [unique, not_null]
+      - name: customer_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customer')
+                field: customer_key
+      - name: product_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_product')
+                field: product_key
+
+  - name: fact_order_fulfillment_line
+    description: "Grain: 1 dòng đơn hàng (Order Fulfillment Analysis)."
+    columns:
+      - name: source_order_line_id
+        tests: [unique, not_null]
+
+  - name: fact_customer_transaction
+    description: "Grain: 1 giao dịch tài chính khách hàng (Customer Payment Analysis)."
+    columns:
+      - name: source_customer_transaction_id
+        tests: [unique, not_null]

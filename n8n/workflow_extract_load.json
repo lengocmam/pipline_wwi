@@ -1,0 +1,162 @@
+{
+  "name": "EL - WWI OLTP -> PostgreSQL Staging (raw_wwi)",
+  "nodes": [
+    {
+      "parameters": { "rule": { "interval": [ { "field": "hours", "hoursInterval": 6 } ] } },
+      "name": "Schedule Trigger (every 6h)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [ -200, 300 ]
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT source_customer_id, customer_name, customer_category_name, buying_group_name, delivery_method_name, credit_limit, account_opened_date, standard_discount_percentage, is_on_credit_hold, payment_days, delivery_city, delivery_state_province, delivery_country FROM sales.customers WHERE last_modified_at >= {{$now.minus({hours:6}).toISO()}}"
+      },
+      "name": "WWI OLTP - Extract customers",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [ 40, 60 ],
+      "credentials": { "postgres": { "id": "2", "name": "wwi_oltp_source (read-only)" } }
+    },
+    {
+      "parameters": { "operation": "upsert", "schema": "raw_wwi", "table": "src_customers" },
+      "name": "Load raw_wwi.src_customers",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [ 320, 60 ],
+      "credentials": { "postgres": { "id": "1", "name": "wwi_dw (staging)" } }
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT source_stock_item_id, stock_item_name, supplier_name, color_name, brand, size, lead_time_days, is_chiller_stock, tax_rate, stock_group_name, current_unit_price, recommended_retail_price FROM warehouse.stock_items WHERE last_modified_at >= {{$now.minus({hours:6}).toISO()}}"
+      },
+      "name": "WWI OLTP - Extract products",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [ 40, 220 ],
+      "credentials": { "postgres": { "id": "2", "name": "wwi_oltp_source (read-only)" } }
+    },
+    {
+      "parameters": { "operation": "upsert", "schema": "raw_wwi", "table": "src_products" },
+      "name": "Load raw_wwi.src_products",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [ 320, 220 ],
+      "credentials": { "postgres": { "id": "1", "name": "wwi_dw (staging)" } }
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT source_invoice_line_id, invoice_date, source_customer_id, source_stock_item_id, source_person_id, quantity_sold, unit_price_ex_tax, revenue_ex_tax, tax_amount, revenue_inc_tax, estimated_cogs FROM sales.invoice_lines WHERE invoice_date >= {{$now.minus({hours:6}).toISODate()}}"
+      },
+      "name": "WWI OLTP - Extract sales invoice lines",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [ 40, 380 ],
+      "credentials": { "postgres": { "id": "2", "name": "wwi_oltp_source (read-only)" } }
+    },
+    {
+      "parameters": { "operation": "insert", "schema": "raw_wwi", "table": "src_sales_invoice_lines" },
+      "name": "Load raw_wwi.src_sales_invoice_lines",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [ 320, 380 ],
+      "credentials": { "postgres": { "id": "1", "name": "wwi_dw (staging)" } }
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT source_order_line_id, order_date, source_customer_id, source_stock_item_id, picker_person_id, ordered_quantity, picked_quantity, unpicked_quantity, picking_lead_time_hours, expected_delivery_lead_days FROM sales.order_lines WHERE order_date >= {{$now.minus({hours:6}).toISODate()}}"
+      },
+      "name": "WWI OLTP - Extract order fulfillment lines",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [ 40, 540 ],
+      "credentials": { "postgres": { "id": "2", "name": "wwi_oltp_source (read-only)" } }
+    },
+    {
+      "parameters": { "operation": "insert", "schema": "raw_wwi", "table": "src_order_fulfillment_lines" },
+      "name": "Load raw_wwi.src_order_fulfillment_lines",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [ 320, 540 ],
+      "credentials": { "postgres": { "id": "1", "name": "wwi_dw (staging)" } }
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT source_customer_transaction_id, transaction_date, source_customer_id, payment_method_name, transaction_type_name, receivable_ex_tax, receivable_tax_amount, receivable_inc_tax, paid_amount, outstanding_amount, is_finalized, days_to_collect, payment_terms_days FROM sales.customer_transactions WHERE transaction_date >= {{$now.minus({hours:6}).toISODate()}}"
+      },
+      "name": "WWI OLTP - Extract customer transactions",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [ 40, 700 ],
+      "credentials": { "postgres": { "id": "2", "name": "wwi_oltp_source (read-only)" } }
+    },
+    {
+      "parameters": { "operation": "insert", "schema": "raw_wwi", "table": "src_customer_transactions" },
+      "name": "Load raw_wwi.src_customer_transactions",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [ 320, 700 ],
+      "credentials": { "postgres": { "id": "1", "name": "wwi_dw (staging)" } }
+    },
+    {
+      "parameters": { "command": "cd /dbt_project && dbt run && dbt test" },
+      "name": "Trigger dbt run + test",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [ 600, 380 ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": { "caseSensitive": true },
+          "conditions": [
+            { "leftValue": "={{$json.exitCode}}", "rightValue": 0, "operator": { "type": "number", "operation": "notEquals" } }
+          ]
+        }
+      },
+      "name": "IF dbt test failed",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [ 840, 380 ]
+    },
+    {
+      "parameters": {
+        "select": "channel",
+        "channelId": "#data-alerts",
+        "text": "⚠️ dbt test FAILED trên pipeline WWI sau lần chạy ELT lúc {{$now.toISO()}} — kiểm tra fulfillment bottleneck / referential integrity."
+      },
+      "name": "Slack - Cảnh báo",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.3,
+      "position": [ 1080, 380 ]
+    }
+  ],
+  "connections": {
+    "Schedule Trigger (every 6h)": {
+      "main": [[
+        { "node": "WWI OLTP - Extract customers", "type": "main", "index": 0 },
+        { "node": "WWI OLTP - Extract products", "type": "main", "index": 0 },
+        { "node": "WWI OLTP - Extract sales invoice lines", "type": "main", "index": 0 },
+        { "node": "WWI OLTP - Extract order fulfillment lines", "type": "main", "index": 0 },
+        { "node": "WWI OLTP - Extract customer transactions", "type": "main", "index": 0 }
+      ]]
+    },
+    "WWI OLTP - Extract customers": { "main": [[{ "node": "Load raw_wwi.src_customers", "type": "main", "index": 0 }]] },
+    "WWI OLTP - Extract products": { "main": [[{ "node": "Load raw_wwi.src_products", "type": "main", "index": 0 }]] },
+    "WWI OLTP - Extract sales invoice lines": { "main": [[{ "node": "Load raw_wwi.src_sales_invoice_lines", "type": "main", "index": 0 }]] },
+    "WWI OLTP - Extract order fulfillment lines": { "main": [[{ "node": "Load raw_wwi.src_order_fulfillment_lines", "type": "main", "index": 0 }]] },
+    "WWI OLTP - Extract customer transactions": { "main": [[{ "node": "Load raw_wwi.src_customer_transactions", "type": "main", "index": 0 }]] },
+    "Load raw_wwi.src_customers": { "main": [[{ "node": "Trigger dbt run + test", "type": "main", "index": 0 }]] },
+    "Load raw_wwi.src_products": { "main": [[{ "node": "Trigger dbt run + test", "type": "main", "index": 0 }]] },
+    "Load raw_wwi.src_sales_invoice_lines": { "main": [[{ "node": "Trigger dbt run + test", "type": "main", "index": 0 }]] },
+    "Load raw_wwi.src_order_fulfillment_lines": { "main": [[{ "node": "Trigger dbt run + test", "type": "main", "index": 0 }]] },
+    "Load raw_wwi.src_customer_transactions": { "main": [[{ "node": "Trigger dbt run + test", "type": "main", "index": 0 }]] },
+    "Trigger dbt run + test": { "main": [[{ "node": "IF dbt test failed", "type": "main", "index": 0 }]] },
+    "IF dbt test failed": { "main": [[{ "node": "Slack - Cảnh báo", "type": "main", "index": 0 }], []] }
+  }
+}

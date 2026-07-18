@@ -1,0 +1,121 @@
+source_stock_item_id,stock_item_name,supplier_name,color_name,brand,size,lead_time_days,is_chiller_stock,tax_rate,stock_group_name,current_unit_price,recommended_retail_price
+1,Early Novelty Items,Ware-Fuentes,Red,PLC Brand,N/A,7,True,10.0,Novelty Items,112.79,129.71
+2,Actually Clothing,Kelly-Carr,N/A,LLC Brand,XL,1,True,10.0,Airline Novelties,36.48,41.95
+3,Memory Mugs,"Cruz, Barnett and Johnson",Red,Ltd Brand,XL,3,False,10.0,Packaging Materials,19.01,21.86
+4,Theory Novelty Items,Cole PLC,White,and Sons Brand,XL,14,False,10.0,Toys,38.52,44.3
+5,Perform Packaging Materials,Hernandez Ltd,Red,PLC Brand,L,1,False,10.0,Clothing,111.8,128.57
+6,Court Toys,Kelly-Carr,White,and Sons Brand,XS,7,False,10.0,Mugs,122.2,140.53
+7,Everyone Novelty Items,"Beck, Brown and Miles",N/A,and Sons Brand,XL,1,True,10.0,Novelty Items,18.37,21.13
+8,Father Mugs,Duffy Group,N/A,Group Brand,XS,1,True,10.0,Novelty Items,11.99,13.79
+9,Above Clothing,Riley-Bryant,N/A,Ltd Brand,S,7,False,10.0,Toys,74.83,86.05
+10,Child Mugs,Duffy Group,Red,and Sons Brand,S,1,False,10.0,Toys,85.2,97.98
+11,Kind Packaging Materials,Duffy Group,White,and Sons Brand,M,3,False,10.0,Packaging Materials,69.14,79.51
+12,Nor Mugs,"Beck, Brown and Miles",N/A,PLC Brand,XS,1,False,10.0,Packaging Materials,30.06,34.57
+13,Hope Airline Novelties,Cole PLC,White,Group Brand,XS,7,True,10.0,Packaging Materials,99.82,114.79
+14,Poor Novelty Items,"Beck, Brown and Miles",White,LLC Brand,XL,1,False,10.0,Packaging Materials,5.61,6.45
+15,Others Clothing,Peterson-Bell,Blue,Ltd Brand,L,14,False,10.0,Airline Novelties,52.53,60.41
+16,From Mugs,Brown-Tate,White,Inc Brand,XL,1,True,10.0,Airline Novelties,76.55,88.03
+17,Car Mugs,Rosario-Hernandez,White,Inc Brand,XS,7,False,10.0,Airline Novelties,144.83,166.55
+18,Rock Airline Novelties,Rangel-Crawford,N/A,LLC Brand,XS,14,False,10.0,Packaging Materials,86.9,99.94
+19,Town Novelty Items,Duffy Group,Blue,Group Brand,L,7,False,10.0,Toys,117.43,135.04
+20,Myself Packaging Materials,"Lane, Maldonado and Griffin",Red,LLC Brand,M,3,False,10.0,Airline Novelties,66.01,75.91
+21,Prepare Clothing,"Lane, Maldonado and Griffin",Black,and Sons Brand,XL,1,False,10.0,Novelty Items,41.14,47.31
+22,Real Mugs,Peterson-Bell,Black,Ltd Brand,XL,3,False,10.0,Packaging Materials,31.12,35.79
+23,Require Airline Novelties,Duffy Group,Red,PLC Brand,XL,1,False,10.0,Toys,119.85,137.83
+24,Sister Clothing,Kelly-Carr,Blue,LLC Brand,XL,3,False,10.0,Mugs,114.05,131.16
+25,Arm Mugs,Rodgers Group,Red,Group Brand,S,7,False,10.0,Airline Novelties,41.51,47.74
+26,Loss Clothing,"Cruz, Barnett and Johnson",White,Ltd Brand,N/A,1,False,10.0,Toys,5.37,6.18
+27,We Mugs,Rangel-Crawford,N/A,LLC Brand,M,3,False,10.0,Clothing,58.33,67.08
+28,Truth Novelty Items,Rangel-Crawford,Red,LLC Brand,L,3,True,10.0,Novelty Items,100.6,115.69
+29,State Toys,"Cruz, Barnett and Johnson",Blue,Inc Brand,XL,7,False,10.0,Airline Novelties,57.72,66.38
+30,Two Airline Novelties,Duffy Group,Red,and Sons Brand,XL,7,False,10.0,Novelty Items,48.21,55.44
+31,Response Mugs,Ware-Fuentes,Red,Inc Brand,L,3,True,10.0,Clothing,113.87,130.95
+32,Success Toys,Rosario-Hernandez,Black,and Sons Brand,XL,7,False,10.0,Novelty Items,162.43,186.79
+33,Operation Packaging Materials,Rodgers Group,White,Group Brand,S,14,False,10.0,Mugs,31.74,36.5
+34,Including Toys,Rangel-Crawford,Black,and Sons Brand,N/A,3,False,10.0,Toys,6.84,7.87
+35,Information Mugs,Cole PLC,White,LLC Brand,XL,7,False,10.0,Mugs,41.91,48.2
+36,Inside Toys,Cole PLC,Blue,and Sons Brand,M,7,False,10.0,Novelty Items,62.6,71.99
+37,Indeed Packaging Materials,Ware-Fuentes,White,Group Brand,XL,1,False,10.0,Toys,108.7,125.0
+38,Body Packaging Materials,Peterson-Bell,Red,PLC Brand,S,7,False,10.0,Packaging Materials,30.67,35.27
+39,Meet Novelty Items,Brown-Tate,White,PLC Brand,L,1,False,10.0,Toys,101.86,117.14
+40,Protect Novelty Items,Hernandez Ltd,Blue,Inc Brand,S,1,False,10.0,Toys,103.4,118.91
+41,Institution Airline Novelties,Rosario-Hernandez,N/A,Group Brand,L,1,False,10.0,Novelty Items,78.47,90.24
+42,Assume Novelty Items,"Ramirez, Perry and Howard",N/A,Ltd Brand,XS,3,False,10.0,Mugs,34.93,40.17
+43,Cut Clothing,Rosario-Hernandez,Black,LLC Brand,L,14,True,10.0,Novelty Items,155.17,178.45
+44,Audience Mugs,Cole PLC,Blue,Ltd Brand,L,3,False,10.0,Novelty Items,54.66,62.86
+45,Detail Packaging Materials,"Ramirez, Perry and Howard",Red,Inc Brand,M,14,False,10.0,Clothing,127.4,146.51
+46,Let Mugs,Rodgers Group,Black,Ltd Brand,XS,1,False,10.0,Novelty Items,29.94,34.43
+47,Commercial Toys,Kelly-Carr,Black,Inc Brand,N/A,14,False,10.0,Packaging Materials,39.94,45.93
+48,Break Packaging Materials,Kelly-Carr,Blue,Group Brand,S,14,False,10.0,Mugs,100.26,115.3
+49,Grow Airline Novelties,Kelly-Carr,White,Ltd Brand,L,14,False,10.0,Clothing,46.34,53.29
+50,Plant Toys,Kelly-Carr,Blue,and Sons Brand,XS,7,False,10.0,Packaging Materials,129.5,148.92
+51,Area Packaging Materials,Riley-Bryant,White,Group Brand,S,3,False,10.0,Novelty Items,80.95,93.09
+52,Blue Mugs,Brown-Tate,Blue,and Sons Brand,N/A,3,False,10.0,Packaging Materials,25.9,29.78
+53,A Clothing,Cole PLC,Red,Group Brand,M,7,True,10.0,Packaging Materials,31.03,35.68
+54,Our Clothing,Kelly-Carr,Black,Ltd Brand,XS,3,False,10.0,Mugs,55.12,63.39
+55,City Mugs,Peterson-Bell,Blue,LLC Brand,S,3,False,10.0,Novelty Items,82.06,94.37
+56,Not Toys,"Beck, Brown and Miles",Blue,Inc Brand,N/A,14,True,10.0,Clothing,160.16,184.18
+57,Blood Novelty Items,Riley-Bryant,Blue,Ltd Brand,N/A,7,False,10.0,Airline Novelties,25.0,28.75
+58,Himself Packaging Materials,"Beck, Brown and Miles",Black,Group Brand,N/A,1,False,10.0,Toys,54.3,62.44
+59,Positive Novelty Items,Brown-Tate,White,Group Brand,M,3,False,10.0,Toys,31.95,36.74
+60,Agree Toys,Duffy Group,White,Group Brand,S,1,False,10.0,Toys,171.08,196.74
+61,Avoid Toys,Riley-Bryant,White,Ltd Brand,M,1,False,10.0,Airline Novelties,23.6,27.14
+62,Two Clothing,"Cruz, Barnett and Johnson",Black,Inc Brand,S,7,False,10.0,Mugs,9.57,11.01
+63,Despite Airline Novelties,Rangel-Crawford,White,Ltd Brand,L,14,True,10.0,Novelty Items,13.69,15.74
+64,Positive Clothing,Peterson-Bell,N/A,and Sons Brand,S,3,True,10.0,Toys,62.83,72.25
+65,However Mugs,Riley-Bryant,Blue,and Sons Brand,N/A,1,False,10.0,Packaging Materials,158.01,181.71
+66,Church Mugs,Peterson-Bell,White,and Sons Brand,XS,1,False,10.0,Packaging Materials,105.09,120.85
+67,Protect Packaging Materials,Rangel-Crawford,N/A,Inc Brand,L,14,False,10.0,Clothing,105.28,121.07
+68,Entire Packaging Materials,Duffy Group,N/A,and Sons Brand,L,7,False,10.0,Toys,164.03,188.63
+69,Hand Airline Novelties,Rodgers Group,Blue,PLC Brand,S,3,False,10.0,Packaging Materials,154.73,177.94
+70,Play Packaging Materials,Riley-Bryant,Red,Group Brand,N/A,7,False,10.0,Mugs,59.0,67.85
+71,Himself Mugs,"Cruz, Barnett and Johnson",White,Ltd Brand,S,1,False,10.0,Packaging Materials,23.59,27.13
+72,Matter Toys,Rangel-Crawford,N/A,and Sons Brand,S,14,False,10.0,Novelty Items,122.62,141.01
+73,Can Mugs,Peterson-Bell,N/A,PLC Brand,N/A,3,False,10.0,Airline Novelties,90.04,103.55
+74,Business Toys,Riley-Bryant,White,PLC Brand,L,3,False,10.0,Mugs,6.97,8.02
+75,Time Clothing,Rosario-Hernandez,Black,Group Brand,XL,7,False,10.0,Mugs,117.26,134.85
+76,Method Clothing,"Beck, Brown and Miles",Black,Ltd Brand,L,14,False,10.0,Airline Novelties,58.85,67.68
+77,Man Packaging Materials,Rangel-Crawford,Black,LLC Brand,M,1,False,10.0,Novelty Items,66.81,76.83
+78,Media Toys,Kelly-Carr,N/A,and Sons Brand,L,7,False,10.0,Clothing,47.32,54.42
+79,Member Airline Novelties,Duffy Group,White,PLC Brand,S,7,False,10.0,Packaging Materials,31.81,36.58
+80,Forget Airline Novelties,Cole PLC,Blue,PLC Brand,M,7,False,10.0,Novelty Items,3.91,4.5
+81,Bed Clothing,"Lane, Maldonado and Griffin",White,and Sons Brand,M,7,False,10.0,Toys,38.3,44.04
+82,Charge Clothing,"Cruz, Barnett and Johnson",White,Inc Brand,XS,3,False,10.0,Toys,59.47,68.39
+83,Blue Airline Novelties,Rangel-Crawford,Black,Inc Brand,N/A,1,False,10.0,Airline Novelties,165.04,189.8
+84,So Airline Novelties,"Cruz, Barnett and Johnson",Red,Ltd Brand,M,7,False,10.0,Toys,17.3,19.9
+85,Guess Packaging Materials,Brown-Tate,White,Ltd Brand,XS,3,False,10.0,Toys,144.92,166.66
+86,Sit Airline Novelties,Riley-Bryant,Red,Inc Brand,M,7,False,10.0,Packaging Materials,34.47,39.64
+87,Evidence Mugs,Riley-Bryant,N/A,PLC Brand,XL,3,False,10.0,Clothing,46.94,53.98
+88,Measure Airline Novelties,Rosario-Hernandez,White,Ltd Brand,L,1,False,10.0,Novelty Items,112.0,128.8
+89,Them Toys,Brown-Tate,N/A,and Sons Brand,L,7,False,10.0,Clothing,100.05,115.06
+90,Role Packaging Materials,Brown-Tate,Red,Group Brand,N/A,14,True,10.0,Toys,55.85,64.23
+91,Color Airline Novelties,Brown-Tate,Red,and Sons Brand,XS,1,False,10.0,Airline Novelties,9.37,10.78
+92,Name Toys,Brown-Tate,N/A,and Sons Brand,L,14,False,10.0,Toys,73.17,84.15
+93,Agency Airline Novelties,"Lane, Maldonado and Griffin",Blue,Inc Brand,M,7,True,10.0,Mugs,59.7,68.66
+94,Describe Packaging Materials,Riley-Bryant,White,LLC Brand,XL,3,False,10.0,Toys,115.21,132.49
+95,News Clothing,Duffy Group,Black,and Sons Brand,XL,3,False,10.0,Clothing,24.04,27.65
+96,High Toys,Riley-Bryant,Red,LLC Brand,M,1,True,10.0,Clothing,50.54,58.12
+97,Choice Packaging Materials,Ware-Fuentes,Blue,PLC Brand,XL,1,False,10.0,Toys,139.81,160.78
+98,Road Novelty Items,"Cruz, Barnett and Johnson",N/A,and Sons Brand,XS,7,False,10.0,Mugs,6.75,7.76
+99,Of Mugs,Ware-Fuentes,N/A,PLC Brand,XS,1,False,10.0,Toys,56.16,64.58
+100,Who Clothing,"Lane, Maldonado and Griffin",Blue,LLC Brand,S,3,False,10.0,Toys,102.08,117.39
+101,Agreement Toys,Brown-Tate,N/A,LLC Brand,XS,14,True,10.0,Novelty Items,125.84,144.72
+102,Son Clothing,Rosario-Hernandez,White,PLC Brand,XS,1,False,10.0,Clothing,9.5,10.92
+103,News Novelty Items,Ware-Fuentes,N/A,Group Brand,M,14,False,10.0,Novelty Items,6.85,7.88
+104,Fire Packaging Materials,Duffy Group,White,and Sons Brand,M,1,False,10.0,Novelty Items,10.19,11.72
+105,Question Novelty Items,Rodgers Group,N/A,Inc Brand,XS,7,False,10.0,Novelty Items,126.61,145.6
+106,Treat Airline Novelties,Peterson-Bell,N/A,Ltd Brand,S,7,False,10.0,Mugs,40.57,46.66
+107,Benefit Novelty Items,"Beck, Brown and Miles",Black,LLC Brand,M,3,False,10.0,Airline Novelties,115.24,132.53
+108,Safe Toys,Rodgers Group,Blue,Group Brand,S,1,False,10.0,Clothing,106.18,122.11
+109,Through Toys,"Cruz, Barnett and Johnson",White,Ltd Brand,L,3,False,10.0,Airline Novelties,43.56,50.09
+110,Every Toys,Duffy Group,N/A,PLC Brand,N/A,14,False,10.0,Airline Novelties,45.46,52.28
+111,National Clothing,Ware-Fuentes,Black,PLC Brand,M,7,True,10.0,Airline Novelties,132.52,152.4
+112,Hit Novelty Items,Rodgers Group,White,Group Brand,L,14,False,10.0,Toys,81.53,93.76
+113,When Toys,Hernandez Ltd,White,PLC Brand,S,3,False,10.0,Clothing,36.95,42.49
+114,Computer Toys,Peterson-Bell,White,and Sons Brand,XL,7,False,10.0,Mugs,125.21,143.99
+115,Heart Mugs,"Ramirez, Perry and Howard",Blue,PLC Brand,XL,3,False,10.0,Clothing,44.04,50.65
+116,Sport Packaging Materials,Rodgers Group,N/A,and Sons Brand,XL,1,False,10.0,Clothing,43.55,50.08
+117,Dog Novelty Items,"Lane, Maldonado and Griffin",Black,PLC Brand,L,14,True,10.0,Novelty Items,3.86,4.44
+118,No Toys,Cole PLC,N/A,PLC Brand,N/A,3,False,10.0,Novelty Items,105.62,121.46
+119,Number Mugs,Rosario-Hernandez,Black,Inc Brand,M,1,False,10.0,Mugs,153.68,176.73
+120,Start Packaging Materials,Riley-Bryant,Red,Group Brand,XS,3,False,10.0,Clothing,113.05,130.01

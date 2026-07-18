@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: raw_wwi
+    schema: raw_wwi
+    description: "Staging do n8n nạp từ OLTP nguồn Wide World Importers (mô phỏng qua CSV export/JDBC extract)."
+    tables:
+      - name: src_customers
+      - name: src_products
+      - name: src_salespeople
+      - name: src_sales_invoice_lines
+      - name: src_order_fulfillment_lines
+      - name: src_customer_transactions

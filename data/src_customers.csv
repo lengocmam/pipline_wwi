@@ -1,0 +1,301 @@
+source_customer_id,customer_name,customer_category_name,buying_group_name,delivery_method_name,credit_limit,account_opened_date,standard_discount_percentage,is_on_credit_hold,payment_days,delivery_city,delivery_state_province,delivery_country
+1,Franklin and Sons,Gift Store,Independent,Delivery Van,5000,2020-03-11,8.93,False,14,Da Nang,Da Nang,Vietnam
+2,Thomas PLC,Supermarket,Independent,Delivery Van,5000,2024-11-07,4.12,False,60,Seattle,Washington,United States
+3,"Martinez, Brown and Fleming",Corporate,Tailspin Toys,Post,20000,2023-08-06,0.6,False,60,Sydney,NSW,Australia
+4,"Peters, Mueller and Rodriguez",Corporate,Independent,Delivery Van,2000,2023-06-25,5.65,True,30,Hanoi,Hanoi,Vietnam
+5,"Brown, Lee and Williams",Supermarket,None,Courier,1000,2021-06-28,1.07,False,45,Sydney,NSW,Australia
+6,Romero PLC,Novelty Shop,Independent,Courier,20000,2023-10-21,5.7,False,14,Da Nang,Da Nang,Vietnam
+7,Wolf Inc,Corporate,Independent,Delivery Van,10000,2023-06-30,6.31,False,30,Sydney,NSW,Australia
+8,Nguyen-Mcpherson,Supermarket,Wingtip Toys,Post,2000,2021-07-13,7.23,False,30,Da Nang,Da Nang,Vietnam
+9,"Hunt, Schwartz and Chavez",Corporate,Tailspin Toys,Post,10000,2023-07-10,6.92,False,14,Seattle,Washington,United States
+10,"Aguirre, Romero and Wright",Novelty Shop,Tailspin Toys,Post,2000,2023-01-15,0.11,False,30,Da Nang,Da Nang,Vietnam
+11,"Mcdowell, Dunlap and Green",Novelty Shop,Wingtip Toys,Customer Collect,5000,2024-07-09,0.03,False,14,Ho Chi Minh City,HCMC,Vietnam
+12,"Orozco, Harris and West",Corporate,Independent,Courier,2000,2020-03-14,7.11,False,14,Sydney,NSW,Australia
+13,Martinez-Ramos,Wholesaler,Wingtip Toys,Post,2000,2023-06-26,5.53,False,14,Hanoi,Hanoi,Vietnam
+14,Lambert Group,Gift Store,Wingtip Toys,Post,2000,2020-07-24,9.17,False,45,Ho Chi Minh City,HCMC,Vietnam
+15,Lewis LLC,Corporate,Wingtip Toys,Customer Collect,1000,2021-05-28,3.98,False,30,Sydney,NSW,Australia
+16,Prince and Sons,Supermarket,Independent,Post,5000,2020-09-06,0.98,False,14,Da Nang,Da Nang,Vietnam
+17,"Schneider, Diaz and King",Supermarket,Wingtip Toys,Delivery Van,5000,2022-12-01,0.15,False,30,Ho Chi Minh City,HCMC,Vietnam
+18,Ponce and Sons,Novelty Shop,None,Courier,1000,2020-01-28,0.3,False,45,Sydney,NSW,Australia
+19,"Cisneros, Sanders and Freeman",Novelty Shop,Independent,Post,20000,2022-06-07,1.75,False,14,Hanoi,Hanoi,Vietnam
+20,"Wall, Martin and Reynolds",Wholesaler,Wingtip Toys,Customer Collect,1000,2021-04-29,7.69,False,45,Da Nang,Da Nang,Vietnam
+21,"Powell, Fisher and Kelly",Supermarket,None,Post,1000,2020-03-21,5.67,False,14,Sydney,NSW,Australia
+22,Bowen Inc,Corporate,None,Delivery Van,5000,2021-08-11,8.71,False,30,Da Nang,Da Nang,Vietnam
+23,Spencer-Alexander,Novelty Shop,None,Customer Collect,20000,2020-08-19,8.96,False,45,Da Nang,Da Nang,Vietnam
+24,Cruz PLC,Wholesaler,Tailspin Toys,Delivery Van,10000,2021-09-17,5.14,False,45,Da Nang,Da Nang,Vietnam
+25,"Phillips, Yu and Rodriguez",Wholesaler,Tailspin Toys,Delivery Van,1000,2021-12-12,1.44,False,14,Hanoi,Hanoi,Vietnam
+26,Bonilla Inc,Gift Store,None,Courier,1000,2023-08-19,1.99,False,60,Da Nang,Da Nang,Vietnam
+27,Baker Inc,Wholesaler,Wingtip Toys,Customer Collect,2000,2020-12-07,6.02,False,60,Seattle,Washington,United States
+28,Nelson and Sons,Supermarket,Independent,Post,5000,2020-09-03,1.45,False,45,Ho Chi Minh City,HCMC,Vietnam
+29,Atkinson-Lowe,Supermarket,Wingtip Toys,Post,1000,2020-05-03,5.18,False,30,Sydney,NSW,Australia
+30,Sullivan-Herrera,Gift Store,None,Customer Collect,2000,2023-05-02,5.09,False,14,Seattle,Washington,United States
+31,"Duncan, Graves and Davis",Gift Store,Tailspin Toys,Customer Collect,5000,2022-11-18,0.29,False,60,Ho Chi Minh City,HCMC,Vietnam
+32,Marsh and Sons,Supermarket,Wingtip Toys,Delivery Van,20000,2021-07-03,0.76,False,14,Hanoi,Hanoi,Vietnam
+33,Woodard-Adams,Wholesaler,Wingtip Toys,Customer Collect,20000,2020-06-22,9.48,False,14,Hanoi,Hanoi,Vietnam
+34,Walters LLC,Supermarket,Tailspin Toys,Customer Collect,10000,2022-08-13,4.9,False,45,Seattle,Washington,United States
+35,Franklin and Sons,Novelty Shop,Tailspin Toys,Post,1000,2023-04-23,4.68,False,60,Da Nang,Da Nang,Vietnam
+36,Baker Inc,Novelty Shop,Tailspin Toys,Customer Collect,10000,2022-12-29,4.31,False,60,Sydney,NSW,Australia
+37,Smith-Gamble,Corporate,Tailspin Toys,Post,5000,2020-10-30,8.0,False,45,Da Nang,Da Nang,Vietnam
+38,Mcintosh-Adams,Corporate,Wingtip Toys,Customer Collect,5000,2022-06-20,6.5,False,60,Ho Chi Minh City,HCMC,Vietnam
+39,Williams Ltd,Supermarket,Independent,Post,5000,2020-09-10,6.85,False,14,Seattle,Washington,United States
+40,Hurley and Sons,Gift Store,Wingtip Toys,Delivery Van,10000,2022-11-13,5.79,False,14,Seattle,Washington,United States
+41,Williams-Harris,Supermarket,Tailspin Toys,Post,1000,2020-09-26,1.44,False,45,Da Nang,Da Nang,Vietnam
+42,Fuller-Schmidt,Novelty Shop,Tailspin Toys,Courier,5000,2024-12-17,2.38,False,45,Ho Chi Minh City,HCMC,Vietnam
+43,Roberts PLC,Corporate,Tailspin Toys,Customer Collect,10000,2021-08-24,2.75,False,14,Da Nang,Da Nang,Vietnam
+44,"Thompson, Reed and Smith",Gift Store,Wingtip Toys,Customer Collect,10000,2022-04-12,0.33,False,60,Seattle,Washington,United States
+45,Johnson-Smith,Novelty Shop,Tailspin Toys,Courier,2000,2023-03-28,6.29,False,45,Seattle,Washington,United States
+46,"Arnold, Lopez and Wells",Wholesaler,Tailspin Toys,Customer Collect,10000,2021-08-13,8.59,False,30,Sydney,NSW,Australia
+47,Rodriguez-Fuentes,Corporate,Tailspin Toys,Courier,2000,2021-07-15,9.48,True,14,Da Nang,Da Nang,Vietnam
+48,Douglas-Gardner,Novelty Shop,Tailspin Toys,Customer Collect,2000,2021-05-13,0.63,False,14,Da Nang,Da Nang,Vietnam
+49,Waller-Parker,Wholesaler,Independent,Customer Collect,1000,2024-02-16,1.92,False,30,Hanoi,Hanoi,Vietnam
+50,Haas LLC,Supermarket,Wingtip Toys,Delivery Van,10000,2020-06-28,6.24,False,30,Seattle,Washington,United States
+51,Collier Ltd,Supermarket,Tailspin Toys,Post,2000,2024-02-25,0.2,False,30,Sydney,NSW,Australia
+52,"Fields, Sullivan and Bailey",Wholesaler,None,Courier,1000,2023-01-23,2.2,False,14,Hanoi,Hanoi,Vietnam
+53,Hood Inc,Corporate,Tailspin Toys,Delivery Van,2000,2021-08-11,3.96,False,45,Sydney,NSW,Australia
+54,Garrett LLC,Wholesaler,Wingtip Toys,Delivery Van,2000,2024-09-15,7.64,False,45,Hanoi,Hanoi,Vietnam
+55,Martin-Miller,Supermarket,Wingtip Toys,Delivery Van,1000,2022-07-19,0.44,False,60,Sydney,NSW,Australia
+56,Harrell-Lambert,Corporate,Wingtip Toys,Courier,20000,2023-06-03,0.55,False,45,Da Nang,Da Nang,Vietnam
+57,George-Schwartz,Supermarket,Tailspin Toys,Delivery Van,5000,2023-11-24,2.38,True,30,Ho Chi Minh City,HCMC,Vietnam
+58,Stevens and Sons,Wholesaler,Tailspin Toys,Customer Collect,2000,2023-03-13,2.23,False,45,Hanoi,Hanoi,Vietnam
+59,Griffin-Baker,Supermarket,Tailspin Toys,Customer Collect,10000,2021-03-29,1.59,False,30,Da Nang,Da Nang,Vietnam
+60,Kaufman-Payne,Novelty Shop,Tailspin Toys,Post,1000,2023-08-24,5.87,False,45,Ho Chi Minh City,HCMC,Vietnam
+61,Johnson LLC,Corporate,Independent,Delivery Van,10000,2022-03-02,1.74,False,60,Ho Chi Minh City,HCMC,Vietnam
+62,Kelly Inc,Wholesaler,None,Post,1000,2021-02-16,0.06,True,14,Seattle,Washington,United States
+63,James-Wells,Supermarket,Tailspin Toys,Customer Collect,1000,2023-01-28,8.67,False,45,Seattle,Washington,United States
+64,"Douglas, Wright and Parsons",Corporate,Wingtip Toys,Post,10000,2023-12-25,4.55,False,60,Seattle,Washington,United States
+65,Baker Inc,Gift Store,Tailspin Toys,Courier,5000,2022-01-21,4.18,False,45,Sydney,NSW,Australia
+66,Ross Inc,Novelty Shop,Wingtip Toys,Delivery Van,5000,2022-08-01,2.52,False,45,Seattle,Washington,United States
+67,Johnson-Torres,Supermarket,Independent,Courier,2000,2024-12-31,8.87,False,45,Seattle,Washington,United States
+68,Miller PLC,Supermarket,Independent,Courier,10000,2023-01-27,9.8,False,30,Ho Chi Minh City,HCMC,Vietnam
+69,Sandoval Ltd,Supermarket,Independent,Customer Collect,1000,2021-09-13,0.68,False,45,Ho Chi Minh City,HCMC,Vietnam
+70,"Price, Nguyen and Rollins",Novelty Shop,None,Post,5000,2023-06-09,6.77,False,14,Sydney,NSW,Australia
+71,Mitchell PLC,Wholesaler,Independent,Courier,2000,2022-09-05,6.75,False,60,Sydney,NSW,Australia
+72,"Thomas, Summers and Espinoza",Novelty Shop,Tailspin Toys,Customer Collect,5000,2022-08-18,5.85,False,14,Seattle,Washington,United States
+73,"Burton, Gross and Burnett",Gift Store,Independent,Courier,2000,2024-08-03,4.13,False,45,Seattle,Washington,United States
+74,Browning PLC,Novelty Shop,Independent,Customer Collect,1000,2021-09-27,3.99,False,30,Seattle,Washington,United States
+75,"Conley, Ballard and Mckenzie",Corporate,Independent,Courier,2000,2020-03-04,7.12,False,30,Seattle,Washington,United States
+76,"Yates, Dawson and Blanchard",Wholesaler,Tailspin Toys,Delivery Van,10000,2021-05-11,0.22,False,60,Seattle,Washington,United States
+77,"Hall, Johnson and Anderson",Corporate,Independent,Courier,20000,2021-11-14,8.68,False,14,Hanoi,Hanoi,Vietnam
+78,Chung-Bennett,Wholesaler,Independent,Courier,2000,2021-03-29,0.87,False,14,Ho Chi Minh City,HCMC,Vietnam
+79,Hansen-Burton,Gift Store,None,Courier,10000,2021-01-21,1.7,False,30,Seattle,Washington,United States
+80,"Schmidt, Sanchez and Baker",Corporate,Independent,Customer Collect,2000,2022-11-15,3.79,False,14,Seattle,Washington,United States
+81,Salinas-Goodman,Gift Store,Tailspin Toys,Customer Collect,5000,2023-01-23,0.08,False,14,Seattle,Washington,United States
+82,"Hurst, Davis and Fox",Wholesaler,None,Courier,10000,2022-02-23,8.82,False,30,Hanoi,Hanoi,Vietnam
+83,"Doyle, King and Jones",Supermarket,Tailspin Toys,Courier,10000,2023-04-14,3.96,False,30,Sydney,NSW,Australia
+84,Young-Avila,Corporate,None,Courier,2000,2022-03-22,3.63,False,45,Ho Chi Minh City,HCMC,Vietnam
+85,Singh Group,Corporate,Tailspin Toys,Post,2000,2020-01-25,3.35,False,45,Hanoi,Hanoi,Vietnam
+86,Bruce-Jones,Gift Store,Independent,Customer Collect,1000,2021-12-23,8.71,False,30,Hanoi,Hanoi,Vietnam
+87,"Mitchell, Williams and Chen",Corporate,None,Delivery Van,5000,2020-11-28,3.36,False,30,Seattle,Washington,United States
+88,Jones and Sons,Wholesaler,Tailspin Toys,Courier,20000,2024-10-31,6.51,False,30,Sydney,NSW,Australia
+89,King-Paul,Corporate,Wingtip Toys,Post,5000,2021-05-03,9.61,False,14,Ho Chi Minh City,HCMC,Vietnam
+90,Howell-Anderson,Supermarket,Tailspin Toys,Courier,5000,2021-10-25,4.22,False,45,Da Nang,Da Nang,Vietnam
+91,Brown-Adams,Novelty Shop,Independent,Courier,2000,2023-02-14,9.13,False,30,Sydney,NSW,Australia
+92,"Garcia, Robinson and Burns",Novelty Shop,Wingtip Toys,Post,5000,2021-10-28,5.54,False,60,Da Nang,Da Nang,Vietnam
+93,"Black, Marshall and Owens",Wholesaler,None,Delivery Van,10000,2022-10-03,3.87,False,60,Seattle,Washington,United States
+94,Holder PLC,Corporate,Tailspin Toys,Delivery Van,1000,2021-07-06,4.67,False,30,Seattle,Washington,United States
+95,Collins Inc,Corporate,Wingtip Toys,Customer Collect,5000,2021-08-06,3.44,False,45,Ho Chi Minh City,HCMC,Vietnam
+96,Smith-Stevens,Supermarket,Independent,Customer Collect,10000,2024-12-03,4.36,False,60,Ho Chi Minh City,HCMC,Vietnam
+97,"Donaldson, Cole and Adams",Corporate,Tailspin Toys,Delivery Van,10000,2021-03-18,2.79,False,60,Hanoi,Hanoi,Vietnam
+98,Rangel and Sons,Wholesaler,Tailspin Toys,Customer Collect,1000,2021-08-28,0.25,False,30,Ho Chi Minh City,HCMC,Vietnam
+99,Perkins and Sons,Corporate,Independent,Courier,2000,2020-04-26,8.05,False,45,Sydney,NSW,Australia
+100,"Warren, Cisneros and Anderson",Supermarket,None,Delivery Van,20000,2024-04-30,2.42,False,14,Ho Chi Minh City,HCMC,Vietnam
+101,"Hicks, Eaton and Warner",Corporate,Tailspin Toys,Delivery Van,1000,2020-02-14,1.3,False,14,Ho Chi Minh City,HCMC,Vietnam
+102,Jimenez Group,Corporate,None,Delivery Van,2000,2020-11-20,1.96,False,14,Seattle,Washington,United States
+103,Johnson-Smith,Novelty Shop,Wingtip Toys,Post,20000,2023-02-02,5.45,False,14,Ho Chi Minh City,HCMC,Vietnam
+104,Maldonado-Sullivan,Novelty Shop,None,Customer Collect,10000,2020-05-16,7.87,False,60,Hanoi,Hanoi,Vietnam
+105,"Taylor, Cooper and Stewart",Supermarket,Independent,Delivery Van,5000,2023-05-25,5.55,False,45,Sydney,NSW,Australia
+106,Smith-Christensen,Gift Store,Independent,Customer Collect,1000,2024-11-19,4.67,False,14,Seattle,Washington,United States
+107,Wilson-House,Corporate,Wingtip Toys,Post,5000,2021-12-13,7.95,False,30,Ho Chi Minh City,HCMC,Vietnam
+108,"Smith, Singh and King",Gift Store,Independent,Delivery Van,2000,2022-06-20,2.4,False,60,Hanoi,Hanoi,Vietnam
+109,Long PLC,Novelty Shop,Wingtip Toys,Post,5000,2023-09-09,3.68,False,60,Da Nang,Da Nang,Vietnam
+110,Ward Group,Corporate,Wingtip Toys,Delivery Van,10000,2020-05-07,2.16,False,60,Seattle,Washington,United States
+111,Dickerson-Ramirez,Wholesaler,None,Customer Collect,5000,2022-11-24,4.05,False,30,Ho Chi Minh City,HCMC,Vietnam
+112,Davenport LLC,Wholesaler,Wingtip Toys,Post,2000,2022-03-05,6.29,False,14,Sydney,NSW,Australia
+113,"Walls, Wright and Baker",Novelty Shop,Tailspin Toys,Delivery Van,2000,2024-09-04,5.81,False,45,Seattle,Washington,United States
+114,"Stewart, Mejia and Glover",Novelty Shop,Tailspin Toys,Post,1000,2022-06-19,2.97,False,14,Sydney,NSW,Australia
+115,Henson-Cain,Supermarket,None,Delivery Van,10000,2021-12-26,4.76,False,45,Hanoi,Hanoi,Vietnam
+116,"Ross, Liu and Spencer",Novelty Shop,Tailspin Toys,Customer Collect,5000,2024-02-15,2.04,False,60,Seattle,Washington,United States
+117,Ball Inc,Gift Store,Independent,Delivery Van,10000,2024-04-11,8.58,False,30,Ho Chi Minh City,HCMC,Vietnam
+118,"Jenkins, Mendez and Taylor",Wholesaler,Independent,Delivery Van,2000,2020-08-11,6.75,False,30,Hanoi,Hanoi,Vietnam
+119,Washington-Barr,Novelty Shop,Tailspin Toys,Courier,1000,2022-12-02,9.42,False,45,Da Nang,Da Nang,Vietnam
+120,"Anderson, Kennedy and Cooper",Novelty Shop,None,Post,5000,2021-04-06,9.98,False,30,Da Nang,Da Nang,Vietnam
+121,Scott-Rodgers,Wholesaler,None,Courier,2000,2023-10-19,5.96,False,45,Hanoi,Hanoi,Vietnam
+122,"Green, Douglas and Turner",Corporate,Tailspin Toys,Courier,1000,2024-02-21,4.4,False,60,Sydney,NSW,Australia
+123,"Caldwell, Wilson and Day",Supermarket,None,Courier,10000,2020-11-12,9.9,False,45,Ho Chi Minh City,HCMC,Vietnam
+124,Clark Group,Novelty Shop,Tailspin Toys,Post,20000,2022-05-03,5.35,False,45,Hanoi,Hanoi,Vietnam
+125,"Robinson, Escobar and Davies",Novelty Shop,Independent,Customer Collect,5000,2021-11-21,4.04,False,60,Sydney,NSW,Australia
+126,Simmons-Kelley,Wholesaler,Wingtip Toys,Delivery Van,20000,2023-09-30,5.1,False,30,Da Nang,Da Nang,Vietnam
+127,Davis LLC,Novelty Shop,Independent,Courier,2000,2021-12-22,1.26,False,30,Sydney,NSW,Australia
+128,"Davis, Allen and Green",Supermarket,Independent,Delivery Van,10000,2020-10-14,7.51,False,60,Da Nang,Da Nang,Vietnam
+129,"Harris, Smith and Harrell",Supermarket,None,Customer Collect,1000,2023-10-15,6.78,False,45,Ho Chi Minh City,HCMC,Vietnam
+130,Gutierrez-Warren,Corporate,Wingtip Toys,Delivery Van,20000,2021-02-18,0.91,False,30,Da Nang,Da Nang,Vietnam
+131,Nelson-Goodwin,Gift Store,None,Customer Collect,5000,2023-06-16,8.52,False,45,Seattle,Washington,United States
+132,Ramirez-Ponce,Supermarket,Wingtip Toys,Delivery Van,2000,2023-06-04,7.36,False,45,Da Nang,Da Nang,Vietnam
+133,Mcdaniel PLC,Supermarket,None,Delivery Van,5000,2024-10-06,7.65,False,14,Da Nang,Da Nang,Vietnam
+134,"Tyler, Allison and Davis",Novelty Shop,Wingtip Toys,Customer Collect,10000,2021-07-20,0.29,False,45,Sydney,NSW,Australia
+135,Cruz Ltd,Gift Store,Tailspin Toys,Customer Collect,1000,2024-08-08,7.18,False,14,Seattle,Washington,United States
+136,Reynolds-Collins,Wholesaler,Independent,Customer Collect,10000,2024-09-14,1.45,False,60,Sydney,NSW,Australia
+137,Martinez Group,Gift Store,Independent,Delivery Van,2000,2022-11-26,0.15,False,30,Seattle,Washington,United States
+138,"Gallagher, Brock and Donaldson",Supermarket,Wingtip Toys,Delivery Van,5000,2020-07-13,7.11,True,30,Ho Chi Minh City,HCMC,Vietnam
+139,Smith-Myers,Gift Store,None,Customer Collect,20000,2024-02-21,6.95,True,45,Da Nang,Da Nang,Vietnam
+140,"Foley, Compton and Wright",Wholesaler,Independent,Post,2000,2024-10-19,7.76,False,60,Da Nang,Da Nang,Vietnam
+141,Walker and Sons,Gift Store,Wingtip Toys,Customer Collect,2000,2024-03-02,2.32,False,30,Hanoi,Hanoi,Vietnam
+142,"Stanton, Rodriguez and Bryan",Corporate,None,Customer Collect,2000,2024-04-04,1.88,False,14,Seattle,Washington,United States
+143,"Holland, Hubbard and Ellis",Supermarket,None,Delivery Van,20000,2022-08-31,8.91,False,30,Seattle,Washington,United States
+144,"Frank, Smith and Martinez",Gift Store,Independent,Delivery Van,2000,2021-07-04,0.68,False,45,Sydney,NSW,Australia
+145,"Gillespie, Brewer and Torres",Wholesaler,Wingtip Toys,Customer Collect,2000,2024-05-26,9.14,False,14,Da Nang,Da Nang,Vietnam
+146,Sims PLC,Corporate,Wingtip Toys,Post,2000,2023-07-15,8.05,False,60,Da Nang,Da Nang,Vietnam
+147,"Kim, Gallagher and Garcia",Supermarket,Independent,Post,20000,2023-12-22,7.58,False,30,Hanoi,Hanoi,Vietnam
+148,Warren-Aguilar,Wholesaler,None,Delivery Van,1000,2023-07-18,1.93,False,60,Hanoi,Hanoi,Vietnam
+149,Green-Gibbs,Gift Store,Wingtip Toys,Customer Collect,1000,2023-12-11,7.19,False,30,Ho Chi Minh City,HCMC,Vietnam
+150,Smith LLC,Wholesaler,Wingtip Toys,Delivery Van,20000,2020-09-17,0.88,False,45,Hanoi,Hanoi,Vietnam
+151,Ramirez-Stewart,Wholesaler,Independent,Delivery Van,10000,2022-04-25,2.89,False,14,Sydney,NSW,Australia
+152,Alvarez and Sons,Supermarket,Independent,Delivery Van,5000,2024-11-18,8.17,False,14,Da Nang,Da Nang,Vietnam
+153,"Wright, Yu and Bush",Gift Store,Wingtip Toys,Delivery Van,2000,2020-07-30,3.99,False,30,Seattle,Washington,United States
+154,Brown-Lee,Gift Store,Wingtip Toys,Post,2000,2020-01-09,3.56,False,14,Seattle,Washington,United States
+155,"Holland, Miller and Perez",Novelty Shop,Wingtip Toys,Delivery Van,2000,2022-04-20,8.44,False,30,Sydney,NSW,Australia
+156,Buckley-Perez,Supermarket,Independent,Post,20000,2024-04-17,4.64,True,45,Hanoi,Hanoi,Vietnam
+157,Dominguez Ltd,Supermarket,Independent,Customer Collect,2000,2023-01-31,6.28,False,30,Da Nang,Da Nang,Vietnam
+158,Cox-Sanders,Corporate,Wingtip Toys,Delivery Van,20000,2023-04-14,6.29,False,45,Da Nang,Da Nang,Vietnam
+159,Robles Ltd,Supermarket,Wingtip Toys,Courier,5000,2020-08-28,8.63,False,14,Hanoi,Hanoi,Vietnam
+160,"Jones, Simpson and Gonzalez",Gift Store,Independent,Post,2000,2022-10-16,9.37,False,30,Seattle,Washington,United States
+161,Hall and Sons,Gift Store,Wingtip Toys,Customer Collect,1000,2022-03-25,1.76,False,60,Sydney,NSW,Australia
+162,Hodges-Phillips,Corporate,Independent,Post,1000,2023-03-17,3.67,False,60,Ho Chi Minh City,HCMC,Vietnam
+163,"Simpson, Lopez and Walker",Supermarket,Tailspin Toys,Delivery Van,20000,2020-11-02,7.99,False,14,Da Nang,Da Nang,Vietnam
+164,Lozano-Brown,Gift Store,Wingtip Toys,Courier,10000,2022-05-05,6.91,False,60,Ho Chi Minh City,HCMC,Vietnam
+165,"Thomas, Long and Lewis",Novelty Shop,Tailspin Toys,Post,1000,2024-10-06,8.97,False,45,Sydney,NSW,Australia
+166,"Thomas, Williams and Brown",Wholesaler,Wingtip Toys,Delivery Van,20000,2024-05-23,0.25,False,60,Ho Chi Minh City,HCMC,Vietnam
+167,Cole-Joseph,Novelty Shop,None,Courier,5000,2021-07-26,7.04,False,45,Seattle,Washington,United States
+168,Oconnor-Bright,Gift Store,Wingtip Toys,Customer Collect,5000,2024-11-22,4.63,True,14,Sydney,NSW,Australia
+169,Murphy and Sons,Corporate,Wingtip Toys,Customer Collect,5000,2023-06-26,10.0,False,30,Da Nang,Da Nang,Vietnam
+170,"Boyle, Francis and Johnson",Wholesaler,Independent,Courier,10000,2023-05-28,4.01,False,30,Ho Chi Minh City,HCMC,Vietnam
+171,"Swanson, Combs and Mercer",Wholesaler,Independent,Delivery Van,1000,2020-08-15,9.06,False,14,Da Nang,Da Nang,Vietnam
+172,Jackson-Smith,Wholesaler,None,Delivery Van,1000,2022-02-16,0.98,False,14,Hanoi,Hanoi,Vietnam
+173,Miller-Fisher,Novelty Shop,Independent,Delivery Van,10000,2024-10-10,2.91,True,30,Seattle,Washington,United States
+174,Hoffman and Sons,Gift Store,Wingtip Toys,Delivery Van,10000,2022-07-15,2.71,False,30,Da Nang,Da Nang,Vietnam
+175,Kelly-Underwood,Wholesaler,Tailspin Toys,Delivery Van,2000,2023-11-19,6.09,False,60,Hanoi,Hanoi,Vietnam
+176,Miller-Thornton,Corporate,Tailspin Toys,Delivery Van,5000,2022-07-26,2.19,False,14,Hanoi,Hanoi,Vietnam
+177,Watson Group,Gift Store,Independent,Customer Collect,2000,2021-08-12,6.77,False,14,Sydney,NSW,Australia
+178,Morris Ltd,Gift Store,Wingtip Toys,Courier,2000,2024-01-20,4.05,False,14,Sydney,NSW,Australia
+179,Johnson-Jenkins,Corporate,None,Courier,20000,2021-12-23,6.09,False,45,Seattle,Washington,United States
+180,"Wang, Williams and Johnson",Gift Store,None,Post,5000,2021-08-22,4.31,False,14,Seattle,Washington,United States
+181,Pratt Inc,Wholesaler,Tailspin Toys,Customer Collect,1000,2021-12-23,7.57,False,14,Seattle,Washington,United States
+182,Lee-Brown,Supermarket,Tailspin Toys,Delivery Van,2000,2022-03-11,1.56,False,14,Hanoi,Hanoi,Vietnam
+183,"Morgan, Nelson and Rosario",Gift Store,None,Courier,5000,2022-12-13,7.38,False,60,Hanoi,Hanoi,Vietnam
+184,"Williams, Francis and Norris",Gift Store,None,Courier,20000,2023-02-11,5.52,False,30,Ho Chi Minh City,HCMC,Vietnam
+185,Evans-Griffith,Novelty Shop,Wingtip Toys,Customer Collect,20000,2023-05-04,6.29,False,60,Hanoi,Hanoi,Vietnam
+186,"Hendricks, Walters and Harding",Corporate,Independent,Customer Collect,1000,2022-02-26,9.42,False,14,Seattle,Washington,United States
+187,Mckenzie Inc,Supermarket,None,Post,5000,2023-08-20,5.65,False,30,Ho Chi Minh City,HCMC,Vietnam
+188,Baldwin-Owens,Supermarket,Tailspin Toys,Post,20000,2021-10-21,2.28,False,30,Ho Chi Minh City,HCMC,Vietnam
+189,Clarke-Mcintyre,Wholesaler,Wingtip Toys,Delivery Van,10000,2020-01-14,4.98,False,30,Hanoi,Hanoi,Vietnam
+190,Anderson-Crawford,Novelty Shop,Independent,Courier,20000,2024-05-30,5.21,False,14,Ho Chi Minh City,HCMC,Vietnam
+191,Lang Ltd,Gift Store,None,Post,1000,2024-03-07,9.26,True,45,Sydney,NSW,Australia
+192,Carson-Mejia,Wholesaler,Tailspin Toys,Customer Collect,1000,2024-10-05,6.7,False,60,Seattle,Washington,United States
+193,"Young, Callahan and Murray",Gift Store,Wingtip Toys,Customer Collect,5000,2022-10-20,5.75,False,14,Hanoi,Hanoi,Vietnam
+194,"Miller, Gonzalez and Mullins",Gift Store,None,Customer Collect,2000,2022-02-18,9.36,False,45,Ho Chi Minh City,HCMC,Vietnam
+195,Russell Ltd,Wholesaler,None,Customer Collect,5000,2022-06-28,1.12,True,30,Sydney,NSW,Australia
+196,Olson PLC,Gift Store,Wingtip Toys,Courier,10000,2021-09-06,7.64,False,30,Hanoi,Hanoi,Vietnam
+197,Martin-Simmons,Novelty Shop,Wingtip Toys,Courier,20000,2021-01-12,6.55,False,14,Seattle,Washington,United States
+198,Huerta LLC,Novelty Shop,Wingtip Toys,Courier,1000,2023-01-04,9.01,False,45,Hanoi,Hanoi,Vietnam
+199,"Miller, Davis and Jimenez",Supermarket,Tailspin Toys,Courier,5000,2021-09-14,8.75,False,30,Da Nang,Da Nang,Vietnam
+200,"Stanton, Thompson and Anderson",Supermarket,None,Delivery Van,1000,2024-07-02,5.85,False,14,Hanoi,Hanoi,Vietnam
+201,Oliver-Craig,Gift Store,None,Courier,10000,2020-10-23,6.96,False,45,Sydney,NSW,Australia
+202,"Ryan, Ayala and Malone",Wholesaler,Independent,Delivery Van,10000,2022-06-11,9.74,False,45,Hanoi,Hanoi,Vietnam
+203,Carter-Bradley,Corporate,Independent,Post,20000,2023-03-24,6.81,False,14,Hanoi,Hanoi,Vietnam
+204,King-Green,Corporate,Tailspin Toys,Courier,1000,2022-02-11,0.37,False,14,Hanoi,Hanoi,Vietnam
+205,Wright-Sanchez,Wholesaler,None,Customer Collect,20000,2023-04-06,3.19,False,30,Sydney,NSW,Australia
+206,Campbell PLC,Gift Store,Wingtip Toys,Post,20000,2021-04-20,7.77,False,14,Ho Chi Minh City,HCMC,Vietnam
+207,Nguyen Group,Novelty Shop,None,Customer Collect,2000,2020-06-29,3.46,False,60,Seattle,Washington,United States
+208,Riddle-Romero,Supermarket,Wingtip Toys,Customer Collect,1000,2024-08-09,9.14,False,45,Ho Chi Minh City,HCMC,Vietnam
+209,Banks Inc,Corporate,Independent,Customer Collect,2000,2021-11-07,4.17,False,45,Hanoi,Hanoi,Vietnam
+210,"Marshall, Johnson and Smith",Supermarket,None,Post,1000,2021-10-25,7.44,False,14,Ho Chi Minh City,HCMC,Vietnam
+211,Pittman LLC,Wholesaler,None,Customer Collect,2000,2024-09-23,9.98,False,45,Ho Chi Minh City,HCMC,Vietnam
+212,Mcdowell and Sons,Novelty Shop,None,Courier,20000,2023-05-30,6.15,False,14,Seattle,Washington,United States
+213,Williams PLC,Novelty Shop,Tailspin Toys,Delivery Van,2000,2024-09-12,2.21,False,60,Hanoi,Hanoi,Vietnam
+214,"Lee, Jones and Hunt",Novelty Shop,None,Courier,2000,2021-05-11,5.27,False,45,Da Nang,Da Nang,Vietnam
+215,Cole LLC,Novelty Shop,Wingtip Toys,Courier,1000,2021-10-29,3.49,False,45,Seattle,Washington,United States
+216,"Bautista, Rodriguez and Carlson",Wholesaler,Independent,Courier,5000,2021-02-22,9.5,False,60,Seattle,Washington,United States
+217,"Bailey, Johnson and Morgan",Gift Store,Tailspin Toys,Customer Collect,5000,2022-05-23,4.43,False,45,Hanoi,Hanoi,Vietnam
+218,Harris LLC,Gift Store,None,Post,20000,2024-12-30,3.4,False,60,Ho Chi Minh City,HCMC,Vietnam
+219,Greene Ltd,Novelty Shop,None,Delivery Van,1000,2020-01-22,5.03,False,60,Hanoi,Hanoi,Vietnam
+220,Briggs LLC,Wholesaler,Tailspin Toys,Courier,1000,2020-02-22,6.88,False,45,Ho Chi Minh City,HCMC,Vietnam
+221,Gregory-Lopez,Gift Store,Tailspin Toys,Post,1000,2020-04-07,8.39,False,60,Hanoi,Hanoi,Vietnam
+222,Miller-Johnson,Wholesaler,Independent,Post,2000,2021-06-09,6.26,False,60,Seattle,Washington,United States
+223,Kelley-Brown,Supermarket,Wingtip Toys,Courier,5000,2023-03-02,5.09,False,30,Da Nang,Da Nang,Vietnam
+224,Flynn Ltd,Corporate,Wingtip Toys,Customer Collect,1000,2022-10-15,6.77,False,60,Hanoi,Hanoi,Vietnam
+225,"Moore, Ferguson and Delgado",Wholesaler,Wingtip Toys,Courier,20000,2021-09-06,2.06,False,60,Sydney,NSW,Australia
+226,Dominguez-Ortiz,Gift Store,Independent,Delivery Van,20000,2023-01-03,6.73,False,60,Da Nang,Da Nang,Vietnam
+227,Contreras-Butler,Wholesaler,Tailspin Toys,Customer Collect,10000,2024-05-03,8.47,False,30,Sydney,NSW,Australia
+228,Edwards PLC,Supermarket,None,Customer Collect,20000,2021-10-01,7.78,False,14,Hanoi,Hanoi,Vietnam
+229,Gutierrez-Smith,Supermarket,Wingtip Toys,Post,2000,2023-01-07,4.9,False,30,Da Nang,Da Nang,Vietnam
+230,Newman-Myers,Gift Store,None,Post,10000,2023-06-23,1.89,False,45,Da Nang,Da Nang,Vietnam
+231,Harris-Smith,Wholesaler,Tailspin Toys,Courier,1000,2022-06-14,9.52,False,60,Da Nang,Da Nang,Vietnam
+232,Henderson Inc,Corporate,Independent,Delivery Van,5000,2022-11-25,8.25,False,30,Sydney,NSW,Australia
+233,Lane-Diaz,Supermarket,Independent,Customer Collect,1000,2024-08-17,5.59,False,30,Hanoi,Hanoi,Vietnam
+234,Anderson Inc,Supermarket,None,Customer Collect,2000,2022-11-25,1.75,False,14,Hanoi,Hanoi,Vietnam
+235,"Thomas, Drake and Sanders",Novelty Shop,None,Post,1000,2024-01-29,1.64,False,14,Hanoi,Hanoi,Vietnam
+236,"Dean, Wood and Gordon",Supermarket,Wingtip Toys,Courier,5000,2023-11-04,7.81,False,14,Seattle,Washington,United States
+237,Bailey and Sons,Supermarket,Wingtip Toys,Delivery Van,1000,2022-05-30,2.36,False,14,Ho Chi Minh City,HCMC,Vietnam
+238,"Jackson, Jones and Reyes",Corporate,None,Customer Collect,10000,2022-03-08,2.6,False,60,Da Nang,Da Nang,Vietnam
+239,Turner Inc,Novelty Shop,Tailspin Toys,Customer Collect,10000,2022-08-08,9.64,False,45,Seattle,Washington,United States
+240,Edwards-Lawson,Novelty Shop,Independent,Delivery Van,20000,2022-01-02,1.68,False,60,Hanoi,Hanoi,Vietnam
+241,"Hughes, Strong and Oliver",Supermarket,Tailspin Toys,Courier,20000,2020-03-24,3.47,False,45,Da Nang,Da Nang,Vietnam
+242,Bowman and Sons,Gift Store,Independent,Delivery Van,5000,2023-05-02,0.93,False,60,Hanoi,Hanoi,Vietnam
+243,"Sullivan, Mathis and Calderon",Corporate,Independent,Post,1000,2023-10-16,6.37,False,14,Sydney,NSW,Australia
+244,Cunningham Inc,Gift Store,None,Customer Collect,1000,2021-12-20,1.37,False,60,Ho Chi Minh City,HCMC,Vietnam
+245,Mays-Moore,Novelty Shop,None,Courier,1000,2022-07-16,6.86,False,60,Hanoi,Hanoi,Vietnam
+246,Martinez-Wright,Novelty Shop,Tailspin Toys,Courier,10000,2020-01-22,4.86,False,45,Seattle,Washington,United States
+247,"Ochoa, Lee and Henson",Wholesaler,Tailspin Toys,Customer Collect,2000,2023-10-17,4.83,False,60,Hanoi,Hanoi,Vietnam
+248,"Johnson, Massey and Wilson",Gift Store,Tailspin Toys,Post,20000,2020-05-19,7.06,False,30,Hanoi,Hanoi,Vietnam
+249,"Bryant, Sweeney and Strickland",Wholesaler,None,Post,20000,2022-12-11,0.06,False,60,Seattle,Washington,United States
+250,"Fisher, Aguilar and Simmons",Wholesaler,None,Post,2000,2021-04-14,6.92,False,45,Da Nang,Da Nang,Vietnam
+251,"Richardson, Gordon and White",Corporate,Independent,Post,2000,2020-07-21,1.33,False,14,Seattle,Washington,United States
+252,Montgomery Group,Wholesaler,Independent,Delivery Van,2000,2022-04-18,6.41,False,60,Ho Chi Minh City,HCMC,Vietnam
+253,Young-Gallagher,Wholesaler,Tailspin Toys,Post,20000,2022-02-05,6.98,False,45,Ho Chi Minh City,HCMC,Vietnam
+254,Copeland-Cochran,Corporate,Wingtip Toys,Courier,10000,2022-10-22,1.33,False,45,Da Nang,Da Nang,Vietnam
+255,Rodriguez-Anderson,Supermarket,Independent,Courier,10000,2022-04-01,7.08,False,14,Ho Chi Minh City,HCMC,Vietnam
+256,Diaz-Lang,Supermarket,None,Courier,2000,2023-08-21,5.88,False,30,Hanoi,Hanoi,Vietnam
+257,"Dixon, Williams and Fields",Novelty Shop,Wingtip Toys,Customer Collect,1000,2023-02-23,2.41,False,45,Sydney,NSW,Australia
+258,Weeks LLC,Novelty Shop,None,Post,10000,2023-03-21,6.29,False,45,Sydney,NSW,Australia
+259,"Dixon, Brown and Gordon",Novelty Shop,None,Post,10000,2020-11-11,1.18,False,60,Ho Chi Minh City,HCMC,Vietnam
+260,Delgado-Mueller,Wholesaler,Wingtip Toys,Delivery Van,20000,2024-12-06,4.25,False,45,Da Nang,Da Nang,Vietnam
+261,Vincent PLC,Novelty Shop,Wingtip Toys,Customer Collect,20000,2021-01-20,9.41,False,60,Seattle,Washington,United States
+262,"Schwartz, Rodriguez and Anderson",Corporate,Wingtip Toys,Courier,20000,2022-05-12,6.77,False,30,Da Nang,Da Nang,Vietnam
+263,Roberts-Shepherd,Supermarket,Tailspin Toys,Delivery Van,1000,2022-09-23,1.55,False,30,Ho Chi Minh City,HCMC,Vietnam
+264,Parks Ltd,Supermarket,Wingtip Toys,Courier,10000,2022-04-02,9.79,False,14,Seattle,Washington,United States
+265,Jones LLC,Supermarket,None,Customer Collect,1000,2022-06-20,8.39,False,45,Ho Chi Minh City,HCMC,Vietnam
+266,"Avila, Moore and Mosley",Novelty Shop,Wingtip Toys,Delivery Van,5000,2024-04-20,4.06,False,30,Hanoi,Hanoi,Vietnam
+267,Stein-Bryant,Novelty Shop,Wingtip Toys,Post,5000,2023-07-03,2.06,False,30,Seattle,Washington,United States
+268,Shaw-Gillespie,Novelty Shop,Independent,Courier,10000,2023-04-18,6.9,False,45,Da Nang,Da Nang,Vietnam
+269,Vargas PLC,Wholesaler,None,Delivery Van,2000,2021-12-04,0.12,False,30,Da Nang,Da Nang,Vietnam
+270,"Young, Watson and Gonzalez",Wholesaler,None,Courier,5000,2023-11-17,4.87,False,30,Sydney,NSW,Australia
+271,Martin-Mayer,Supermarket,Independent,Courier,10000,2022-12-21,0.43,False,30,Sydney,NSW,Australia
+272,"Murphy, Bennett and Conner",Supermarket,Wingtip Toys,Delivery Van,20000,2024-03-08,8.96,False,60,Sydney,NSW,Australia
+273,Wilson-Schmidt,Corporate,None,Delivery Van,5000,2024-07-28,3.04,False,30,Ho Chi Minh City,HCMC,Vietnam
+274,"Garrison, Burch and Chavez",Supermarket,Independent,Delivery Van,10000,2020-07-07,1.11,False,14,Hanoi,Hanoi,Vietnam
+275,"Carpenter, Khan and Garcia",Wholesaler,Wingtip Toys,Post,20000,2020-12-15,3.09,False,45,Hanoi,Hanoi,Vietnam
+276,"Soto, Long and Salinas",Wholesaler,Independent,Customer Collect,1000,2022-01-12,9.63,False,60,Seattle,Washington,United States
+277,Bennett-Wood,Wholesaler,None,Post,5000,2021-10-13,1.61,False,45,Da Nang,Da Nang,Vietnam
+278,Ward Inc,Corporate,Independent,Courier,20000,2022-01-20,4.45,False,60,Hanoi,Hanoi,Vietnam
+279,Hall-Gilbert,Wholesaler,None,Courier,2000,2020-06-02,5.69,False,14,Sydney,NSW,Australia
+280,Phillips PLC,Supermarket,Wingtip Toys,Customer Collect,5000,2024-08-18,2.9,False,60,Da Nang,Da Nang,Vietnam
+281,Collins-Church,Wholesaler,None,Delivery Van,2000,2021-09-28,5.58,False,30,Ho Chi Minh City,HCMC,Vietnam
+282,"Hebert, Huang and Quinn",Gift Store,Tailspin Toys,Customer Collect,10000,2022-11-15,0.46,False,45,Sydney,NSW,Australia
+283,"Johnson, Hernandez and Jensen",Novelty Shop,Independent,Post,1000,2020-12-25,4.69,False,60,Sydney,NSW,Australia
+284,Butler-Diaz,Gift Store,Independent,Courier,5000,2020-08-14,9.8,False,14,Ho Chi Minh City,HCMC,Vietnam
+285,Anderson and Sons,Novelty Shop,Wingtip Toys,Delivery Van,1000,2023-09-05,4.86,False,45,Ho Chi Minh City,HCMC,Vietnam
+286,"Delgado, Johnson and Smith",Corporate,Independent,Courier,20000,2021-08-26,7.47,False,45,Da Nang,Da Nang,Vietnam
+287,Torres-Mills,Wholesaler,Independent,Post,2000,2023-11-13,3.32,False,45,Hanoi,Hanoi,Vietnam
+288,"Walker, Silva and Chapman",Novelty Shop,None,Post,1000,2021-12-04,7.39,False,60,Hanoi,Hanoi,Vietnam
+289,Diaz Group,Corporate,None,Customer Collect,5000,2024-08-07,2.64,False,14,Da Nang,Da Nang,Vietnam
+290,Taylor and Sons,Corporate,None,Delivery Van,10000,2022-11-08,6.45,False,45,Ho Chi Minh City,HCMC,Vietnam
+291,"Hernandez, Davis and Little",Corporate,Tailspin Toys,Delivery Van,2000,2024-12-23,9.57,False,60,Hanoi,Hanoi,Vietnam
+292,"Casey, Morales and Baker",Novelty Shop,Independent,Delivery Van,20000,2022-05-11,4.88,False,45,Da Nang,Da Nang,Vietnam
+293,Brown PLC,Corporate,Wingtip Toys,Delivery Van,1000,2023-07-16,7.84,False,60,Da Nang,Da Nang,Vietnam
+294,Wheeler-Lane,Supermarket,Independent,Courier,2000,2020-11-16,3.22,False,14,Seattle,Washington,United States
+295,"Giles, Quinn and Wright",Supermarket,None,Customer Collect,2000,2022-12-09,3.59,False,60,Seattle,Washington,United States
+296,Williams PLC,Novelty Shop,Tailspin Toys,Customer Collect,10000,2021-08-16,0.91,False,60,Hanoi,Hanoi,Vietnam
+297,Sullivan and Sons,Gift Store,Tailspin Toys,Delivery Van,10000,2024-07-29,2.86,False,30,Da Nang,Da Nang,Vietnam
+298,Brown Inc,Supermarket,Independent,Customer Collect,10000,2022-11-13,6.13,False,30,Da Nang,Da Nang,Vietnam
+299,Salazar Ltd,Novelty Shop,Wingtip Toys,Delivery Van,1000,2021-03-01,7.31,False,14,Hanoi,Hanoi,Vietnam
+300,Thomas and Sons,Novelty Shop,Independent,Delivery Van,1000,2022-10-31,6.99,True,30,Ho Chi Minh City,HCMC,Vietnam

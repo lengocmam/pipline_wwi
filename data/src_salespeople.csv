@@ -1,0 +1,21 @@
+source_person_id,full_name,preferred_name,is_employee,is_salesperson,email_address
+1,Chris Curtis,Chris,True,True,chris.curtis@wwi-demo.com
+2,Joshua Diaz,Joshua,True,True,joshua.diaz@wwi-demo.com
+3,Jordan Johnson,Jordan,True,True,jordan.johnson@wwi-demo.com
+4,Benjamin Davis,Benjamin,True,True,benjamin.davis@wwi-demo.com
+5,Ronald Martinez,Ronald,True,True,ronald.martinez@wwi-demo.com
+6,Mark Meza,Mark,True,True,mark.meza@wwi-demo.com
+7,Jennifer Cherry,Jennifer,True,True,jennifer.cherry@wwi-demo.com
+8,Scott Roberts,Scott,True,True,scott.roberts@wwi-demo.com
+9,Bruce Parker,Bruce,True,True,bruce.parker@wwi-demo.com
+10,Catherine Perkins,Catherine,True,True,catherine.perkins@wwi-demo.com
+11,Jacqueline Kelley,Jacqueline,True,True,jacqueline.kelley@wwi-demo.com
+12,Anthony Harris,Anthony,True,True,anthony.harris@wwi-demo.com
+13,Jessica Edwards,Jessica,True,True,jessica.edwards@wwi-demo.com
+14,Jody Evans,Jody,True,False,jody.evans@wwi-demo.com
+15,Melissa Sanchez,Melissa,True,True,melissa.sanchez@wwi-demo.com
+16,Kelly Golden,Kelly,True,True,kelly.golden@wwi-demo.com
+17,Donna Baird,Donna,True,True,donna.baird@wwi-demo.com
+18,Jason Sherman,Jason,True,False,jason.sherman@wwi-demo.com
+19,John Williams,John,True,True,john.williams@wwi-demo.com
+20,Pamela Berry,Pamela,True,True,pamela.berry@wwi-demo.com
